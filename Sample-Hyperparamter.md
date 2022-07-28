@@ -68,5 +68,5 @@ Here you can find a sample hyperparameter of the latest version:
 
 Please note that this might change very quickly.
 
-* *train* is a python file containing the lightning class
-* you do not need to have the parameters for your models, mate will automatically generate those in case it does not exists yet.
+* **train** is a python file containing the lightning class
+* you do not need to have the parameters for your models, mate will automatically generate those in case its missing from the json file.

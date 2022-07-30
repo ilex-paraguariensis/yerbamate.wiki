@@ -4,8 +4,8 @@ Here you can find a sample hyperparameter of the latest version:
     "train": "classification",
     "model": {
         "classifier": {
-            "module": "modules.conv2d.resnet",
-            "model": "ResNetClassifier",
+            "folder": "modules.conv2d.resnet",
+            "class": "ResNetClassifier",
             "params": {
                 "in_features": 165,
                 "h_embedding": 1,
